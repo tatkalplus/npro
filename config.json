@@ -1,5 +1,5 @@
 {
-  "offline_mode": false,
+  "offline_mode": true,
   "primary": "https://netxpanel.in/license/user.php",
   "backup1": "https://netxpanel.in/license/user.php",
   "backup2": "https://netxpanel.in/license/user.php",
