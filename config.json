@@ -1,6 +1,6 @@
 {
   "offline_mode": false,
-  "app_version": "2027.1.2",
+  "app_version": "2027.1.1",
   "primary": "https://vps.netxbot.online/api/license_verify.php",
   "backup1": "https://netxpanel.in/license/user.php",
   "backup2": "https://netxpanel.in/license/user.php",
