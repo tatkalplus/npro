@@ -1,6 +1,6 @@
 {
   "offline_mode": false,
-  "app_version": "2027.1.3",
+  "app_version": "2027.1.4",
   "primary": "https://npropanel.com/api/license_verify.php",
   "backup1": "https://netxpanel.in/license/user.php",
   "backup2": "https://netxpanel.in/license/user.php",
